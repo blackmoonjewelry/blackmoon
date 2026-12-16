@@ -1,6 +1,7 @@
+---
 deployment:
   branches:
     - main
   tasks:
     - export DEPLOYPATH=/home/blackmoo/public_html
-    - /bin/cp -R . $DEPLOYPATH
+    - /bin/cp -R * $DEPLOYPATH
